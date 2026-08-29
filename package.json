@@ -1,0 +1,24 @@
+{
+  "name": "tetris",
+  "version": "1.0.0",
+  "description": "Projeto acadêmico desenvolvido com HTML5, CSS3 e JavaScript puro.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GabrielFuentes77/Tetris.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/GabrielFuentes77/Tetris/issues"
+  },
+  "homepage": "https://github.com/GabrielFuentes77/Tetris#readme",
+  "devDependencies": {
+    "prettier": "^3.9.6"
+  }
+}
